@@ -1,0 +1,235 @@
+@import "https://fonts.googleapis.com/css2?family=Short+Stack&display=swap";
+/* [project]/node_modules/doodle.css/doodle.css [app-client] (css) */
+.doodle * {
+  box-sizing: border-box;
+}
+
+.doodle {
+  background-color: #fdf7f1;
+  color: #3c3c3c;
+}
+
+.doodle input, .doodle textarea, .doodle table, .doodle img {
+  max-width: 100%;
+}
+
+.doodle fieldset * {
+  max-width: calc(100vw - 100px);
+}
+
+.doodle table {
+  overflow: scroll;
+}
+
+.doodle a {
+  color: #1c1c1c;
+  font-weight: bold;
+}
+
+.doodle ul li {
+  list-style-type: "* ";
+}
+
+.doodle label {
+  padding: .25em 0;
+  display: inline-block;
+}
+
+.doodle fieldset, .doodle textarea {
+  border-style: solid;
+  border-width: 10px;
+  border-image: url("/_next/static/media/border.4892a09e.svg") 10;
+}
+
+.doodle .border, .doodle-border {
+  border-style: solid;
+  border-width: 10px;
+  border-image: url("/_next/static/media/button.523e95f8.svg") 10;
+}
+
+.doodle button, .doodle input, .doodle select {
+  border-style: solid;
+  border-width: 10px;
+  border-image: url("/_next/static/media/button.523e95f8.svg") 10;
+}
+
+.doodle button {
+  text-align: center;
+}
+
+.doodle input[type="color"] {
+  min-height: 1.5em;
+}
+
+.doodle hr {
+  border-style: solid;
+  border-width: 0 3px 6px;
+  border-image: url("/_next/static/media/hr.e4659937.svg") 0 3 6;
+}
+
+.doodle blockquote {
+  border-left-style: solid;
+  border-width: 0 6px 3px;
+  border-image: url("/_next/static/media/bq.e3f13950.svg") 0 6 3;
+  padding-left: .5em;
+}
+
+.doodle pre {
+  overflow: auto;
+}
+
+.doodle table {
+  border-collapse: collapse;
+  overflow: auto;
+  display: block;
+}
+
+.doodle table thead {
+  border-bottom: 3px solid #bbb;
+}
+
+.doodle table caption {
+  border-bottom-style: solid;
+  border-width: 0 3px 6px;
+  border-image: url("/_next/static/media/hr.e4659937.svg") 0 3 6;
+}
+
+.doodle table td {
+  vertical-align: top;
+}
+
+.doodle img {
+  border-radius: 3px;
+  border-style: solid;
+  border-width: 3px;
+  border-image: url("/_next/static/media/button.523e95f8.svg") 3;
+}
+
+.doodle select {
+  appearance: none;
+  padding-right: 1.5em;
+  background: url("/_next/static/media/caret.80051972.svg") 100% no-repeat;
+  background-position-x: calc(100% - 10px);
+}
+
+.doodle select[multiple] {
+  background: none;
+  padding: 0;
+}
+
+.doodle button, .doodle textarea, .doodle input, .doodle select {
+  background-color: unset;
+  font-family: Short Stack, cursive;
+  font-size: 1em;
+  color: #3c3c3c;
+}
+
+.doodle input[type="checkbox"] {
+  border-width: 6px;
+  border-image: url("/_next/static/media/checkbox.1af9ccb3.svg") 6;
+}
+
+.doodle input[type="radio"] {
+  border-width: 16px;
+  border-image: url("/_next/static/media/radio.7985245f.svg") 16;
+}
+
+.doodle input[type="checkbox"], .doodle input[type="radio"] {
+  appearance: none;
+  outline: 0;
+  background: none;
+  width: 1.5em;
+  height: 1.5em;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.doodle input[type="checkbox"]:after, .doodle input[type="radio"]:after {
+  font-size: 1.25em;
+  content: " ";
+  margin-bottom: -.25em;
+}
+
+.doodle input[type="checkbox"]:disabled:after, .doodle input[type="radio"]:disabled:after {
+  content: "-";
+  color: gray;
+}
+
+.doodle input[type="checkbox"]:checked:after, .doodle input[type="radio"]:checked:after {
+  content: "*";
+}
+
+
+/* [project]/src/app/globals.css [app-client] (css) */
+body {
+  font-family: Short Stack, cursive;
+  padding: 50px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+.doodle button, .doodle textarea, .doodle input, .doodle select {
+  font-family: Short Stack, cursive;
+}
+
+.doodle button {
+  cursor: pointer;
+}
+
+td {
+  min-width: 200px;
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.note-fieldset {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.note-form input, .note-form textarea, .note-form select {
+  margin-bottom: 10px;
+  display: block;
+  width: 100%;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+select {
+  padding: 10px;
+}
+
+
+/*# sourceMappingURL=_89c605._.css.map*/
