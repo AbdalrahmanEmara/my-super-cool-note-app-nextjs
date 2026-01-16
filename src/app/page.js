@@ -9,12 +9,14 @@ export default function Home() {
         </li>
         <li>
           <Link href="/write">Write a Note</Link>
-        </li>        <li>
+        </li>
+        <li>
           <Link href="/teacher">Secret Teacher Feed</Link>
-        </li>        <li>
+        </li>
+        <li>
           <Link href="/who-am-i">Who Am I</Link>
-        </li>       
+        </li>
       </ul>
     </div>
-  )
+  );
 }

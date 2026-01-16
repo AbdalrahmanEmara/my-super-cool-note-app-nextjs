@@ -1,5 +1,17 @@
 {
-  "node": {},
+  "node": {
+    "4069cead7819beb6d2f23be0952c49d7d06891dbf3": {
+      "workers": {
+        "app/write/page": {
+          "moduleId": "[project]/.next-internal/server/app/write/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/write/postNote.js [app-rsc] (ecmascript)\" } [app-rsc] (ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/write/page": "rsc"
+      }
+    }
+  },
   "edge": {},
-  "encryptionKey": "Cht39Dsv3bfH7KEYjve/P8wiLaNYUWDSibRw3CA2YBM="
+  "encryptionKey": "nYy6POxVjI7R3PWqul07KDrhALwUyBe2i70olvEl76I="
 }

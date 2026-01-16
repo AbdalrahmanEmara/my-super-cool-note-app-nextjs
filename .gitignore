@@ -10,3 +10,13 @@ yarn-error.log*
 *.log
 *.swp
 *.swo
+./node_modules
+./.next
+.next/
+out/
+/build/
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+/.turbo
