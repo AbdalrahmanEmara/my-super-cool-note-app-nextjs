@@ -10,6 +10,17 @@
       "layer": {
         "app/write/page": "rsc"
       }
+    },
+    "40b4de2201c9d2358b61b08091a208555850852800": {
+      "workers": {
+        "app/teacher/page": {
+          "moduleId": "[project]/.next-internal/server/app/teacher/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/app/teacher/fetchNotes.js [app-rsc] (ecmascript)\" } [app-rsc] (ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/teacher/page": "rsc"
+      }
     }
   },
   "edge": {},
